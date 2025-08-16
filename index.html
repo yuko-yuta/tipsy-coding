@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ブロック崩しゲーム</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>ブロック崩しゲーム</h1>
+      <div class="game-info">
+        <span>スコア: <span id="score">0</span></span>
+        <span>ライフ: <span id="lives">3</span></span>
+      </div>
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+      <div class="controls">
+        <p>
+          操作方法:
+          マウスまたは左右矢印キーでパドルを動かしてボールを跳ね返し、ブロックを全て壊してください！
+          <br />
+          <small>※ ボールは反射するたびに少しずつ速くなります</small>
+        </p>
+        <p>
+          アイテム: ブロックを壊すとランダムにアイテムが出現します！
+          <br />
+          <span style="color: #ff6b6b">赤(+): ボール追加</span> |
+          <span style="color: #fdcb6e">黄(×): ボール複製</span> |
+          <span style="color: #00b894">緑(W): パドル拡大</span> |
+          <span style="color: #fd79a8">ピンク(N): パドル縮小</span> |
+          <span style="color: #e17055">オレンジ(↑): ボール速度上昇</span> |
+          <span style="color: #6c5ce7">紫(↓): ボール速度下降</span> |
+          <span style="color: #00cec9">ティール(P↑): パドル速度上昇</span> |
+          <span style="color: #a29bfe">ラベンダー(P↓): パドル速度下降</span>
+        </p>
+        <button id="startButton">ゲーム開始</button>
+        <button id="resetButton">リセット</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
